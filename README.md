@@ -181,4 +181,4 @@ Cette application est un socle de demonstration. Pour un deploiement public, rem
 
 ## Contribution et licence
 
-Les issues et pull requests sont bienvenues. Le projet est distribue sous [licence MIT](LICENSE).
+Les issues et pull requests sont bienvenues. Chat App est un logiciel libre sous [licence MIT](LICENSE).
